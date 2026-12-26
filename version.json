@@ -1,6 +1,6 @@
 {
-  "versionCode": 67,
-  "versionName": "1.2.49",
+  "versionCode": 68,
+  "versionName": "1.2.50",
   "apkUrl": "https://github.com/avonartindia-oss/GiNiTV/releases/latest/download/VICKY4KHUB.apk",
-  "notes": "4K Vicky v1.2.49: Decoder mode toggle (Auto/HW/SW), 24h mirror blacklist, focus polish, IntroDB, and all Plavio upgrades."
+  "notes": "4K Vicky v1.2.50: Much faster search (6s cap + 5m cache), parallel Megix detail loading, pre-warmed domain cache, shared Cinemeta IMDb cache."
 }
