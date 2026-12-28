@@ -1,6 +1,6 @@
 {
-  "versionCode": 103,
-  "versionName": "1.2.85",
+  "versionCode": 107,
+  "versionName": "1.2.89",
   "apkUrl": "https://github.com/avonartindia-oss/GiNiTV/releases/latest/download/VICKY4KHUB.apk",
-  "notes": "4K Vicky v1.2.85: Auto update check on launch, default GitHub manifest URL, and in-app APK download & install."
+  "notes": "4K Vicky v1.2.89: Auto-enabled Phisher IPTVPlayer M3U in Live TV and added native DesiCinemas (desicinemas.si + VidHide/morencius HLS)."
 }
