@@ -1,6 +1,6 @@
 {
-  "versionCode": 68,
-  "versionName": "1.2.50",
+  "versionCode": 103,
+  "versionName": "1.2.85",
   "apkUrl": "https://github.com/avonartindia-oss/GiNiTV/releases/latest/download/VICKY4KHUB.apk",
-  "notes": "4K Vicky v1.2.50: Much faster search (6s cap + 5m cache), parallel Megix detail loading, pre-warmed domain cache, shared Cinemeta IMDb cache."
+  "notes": "4K Vicky v1.2.85: Auto update check on launch, default GitHub manifest URL, and in-app APK download & install."
 }
