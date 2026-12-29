@@ -1,6 +1,6 @@
 {
-  "versionCode": 114,
-  "versionName": "1.2.96",
+  "versionCode": 116,
+  "versionName": "1.2.98",
   "apkUrl": "https://github.com/avonartindia-oss/GiNiTV/releases/latest/download/VICKY4KHUB.apk",
-  "notes": "4K Vicky v1.2.96: Cache-busted OTA manifest checks (no-cache + timestamp) for instant update detection."
+  "notes": "4K Vicky v1.2.98: Fixed cold-start Home ('No titles found') by increasing catalog latch timeout from 3.5s to 7.5s (+4s 4KHDHub grace wait)."
 }
