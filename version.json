@@ -1,6 +1,6 @@
 {
-  "versionCode": 110,
-  "versionName": "1.2.92",
+  "versionCode": 112,
+  "versionName": "1.2.94",
   "apkUrl": "https://github.com/avonartindia-oss/GiNiTV/releases/latest/download/VICKY4KHUB.apk",
-  "notes": "4K Vicky v1.2.92: TiviMate-style LIVE TV with sleek borderless group rows and top-right live video mini-preview."
+  "notes": "4K Vicky v1.2.94: Expanded NetMirror categories with multi-seed catalog browsing and non-empty caching."
 }
