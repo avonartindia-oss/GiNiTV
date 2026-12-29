@@ -1,6 +1,6 @@
 {
-  "versionCode": 116,
-  "versionName": "1.2.98",
+  "versionCode": 117,
+  "versionName": "1.2.99",
   "apkUrl": "https://github.com/avonartindia-oss/GiNiTV/releases/latest/download/VICKY4KHUB.apk",
-  "notes": "4K Vicky v1.2.98: Fixed cold-start Home ('No titles found') by increasing catalog latch timeout from 3.5s to 7.5s (+4s 4KHDHub grace wait)."
+  "notes": "4K Vicky v1.2.99: Bypassed redundant SimpleCache disk writes on ParallelHttpProxy (127.0.0.1) and capped VOD buffer to 24MB on <=2GB RAM boxes to stop swap/AudioTrack lag."
 }
