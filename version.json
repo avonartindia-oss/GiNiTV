@@ -1,6 +1,6 @@
 {
-  "versionCode": 112,
-  "versionName": "1.2.94",
+  "versionCode": 113,
+  "versionName": "1.2.95",
   "apkUrl": "https://github.com/avonartindia-oss/GiNiTV/releases/latest/download/VICKY4KHUB.apk",
-  "notes": "4K Vicky v1.2.94: Expanded NetMirror categories with multi-seed catalog browsing and non-empty caching."
+  "notes": "4K Vicky v1.2.95: Added OwnTV patterns — 2-pane Groups+Channels overlay guide, 0ms/500ms ZapTuneDelay, 0-9 DirectTune, and live OSD clock."
 }
