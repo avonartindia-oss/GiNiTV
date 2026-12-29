@@ -1,6 +1,6 @@
 {
-  "versionCode": 107,
-  "versionName": "1.2.89",
+  "versionCode": 109,
+  "versionName": "1.2.91",
   "apkUrl": "https://github.com/avonartindia-oss/GiNiTV/releases/latest/download/VICKY4KHUB.apk",
-  "notes": "4K Vicky v1.2.89: Auto-enabled Phisher IPTVPlayer M3U in Live TV and added native DesiCinemas (desicinemas.si + VidHide/morencius HLS)."
+  "notes": "4K Vicky v1.2.91: Renamed category to LIVE TV with TiviMate-style 3-pane Groups, Channels (with logos & numbers), Favorites, and Info/Watch pane."
 }
