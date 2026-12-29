@@ -1,6 +1,6 @@
 {
-  "versionCode": 109,
-  "versionName": "1.2.91",
+  "versionCode": 110,
+  "versionName": "1.2.92",
   "apkUrl": "https://github.com/avonartindia-oss/GiNiTV/releases/latest/download/VICKY4KHUB.apk",
-  "notes": "4K Vicky v1.2.91: Renamed category to LIVE TV with TiviMate-style 3-pane Groups, Channels (with logos & numbers), Favorites, and Info/Watch pane."
+  "notes": "4K Vicky v1.2.92: TiviMate-style LIVE TV with sleek borderless group rows and top-right live video mini-preview."
 }
