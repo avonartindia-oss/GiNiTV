@@ -1,6 +1,6 @@
 {
-  "versionCode": 117,
-  "versionName": "1.2.99",
-  "apkUrl": "https://github.com/avonartindia-oss/GiNiTV/releases/latest/download/VICKY4KHUB.apk",
-  "notes": "4K Vicky v1.2.99: Bypassed redundant SimpleCache disk writes on ParallelHttpProxy (127.0.0.1) and capped VOD buffer to 24MB on <=2GB RAM boxes to stop swap/AudioTrack lag."
+    "versionCode":  126,
+    "versionName":  "1.2.108",
+    "apkUrl":  "https://github.com/avonartindia-oss/GiNiTV/releases/latest/download/VICKY4KHUB.apk",
+    "notes":  "4K Vicky v1.2.108: \u003e2.5GB RAM 2160p priority with dead-mirror fallback, 64MB low-RAM buffer, 250ms E-AC-3 passthrough fix, 1MB proxy chunks, and auto direct-stream switching."
 }
